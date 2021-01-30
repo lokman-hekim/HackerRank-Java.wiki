@@ -8,7 +8,7 @@ So you will be able to examine the solving way of problems.
 * [Sales By Match](https://github.com/lokman-hekim/HackerRank-Java/wiki/Sales-By-Match)
 * [Counting Valley](https://github.com/lokman-hekim/HackerRank-Java/wiki/Counting-Valley)
 * [Jumping On The Clouds](https://github.com/lokman-hekim/HackerRank-Java/wiki/Jumping-on-the-Clouds)
-* [Repeated String](https://github.com/lokman-hekim/HackerRank-Java/wiki/Repeated-String)  
+* [Repeated Strings](https://github.com/lokman-hekim/HackerRank-Java/wiki/Repeated-Strings)  
 ### Arrays  
 * [2D Array - DS](https://github.com/lokman-hekim/HackerRank-Java/wiki/2D-Array-DS)
 * [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank-Java/wiki/Arrays:-Left-Rotation)
