@@ -61,4 +61,4 @@ Because all of the first _n = 1000000000000_ letters of the infinite string are 
 
 **My Solution**
 
-[Java - Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank-Java/tree/master/RepeatedString)  
+[Java - Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank-Java/tree/master/RepeatedStrings)  
