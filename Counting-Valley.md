@@ -50,4 +50,4 @@ The hiker enters and leaves one valley.
 
 **My Solution**  
 
-[Java - Counting Valley - on Github Repo](https://github.com/lokman-hekim/HackerRan-Javak/tree/master/CountingValleys)
+[Java - Counting Valley - on Github Repo](https://github.com/lokman-hekim/HackerRank-Java/tree/master/CountingValleys)
