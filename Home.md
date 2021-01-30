@@ -10,7 +10,7 @@ So you will be able to examine the solving way of problems.
 * [Jumping On The Clouds](https://github.com/lokman-hekim/HackerRank-Java/wiki/Jumping-on-the-Clouds)
 * [Repeated String](https://github.com/lokman-hekim/HackerRank-Java/wiki/Repeated-String)  
 ### Arrays  
-* [2D Array - DS](https://github.com/lokman-hekim/HackerRank-Java/wiki/2D-Array---DS)
+* [2D Array - DS](https://github.com/lokman-hekim/HackerRank-Java/wiki/2D-Array-DS)
 * [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank-Java/wiki/Arrays:-Left-Rotation)
 * [New Year Chaos](https://github.com/lokman-hekim/HackerRank-Java/wiki/New-Year-Chaos)
 * [Minimum Swaps](https://github.com/lokman-hekim/HackerRank-Java/wiki/Minimum-Swaps)
