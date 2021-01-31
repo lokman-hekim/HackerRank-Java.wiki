@@ -15,3 +15,5 @@ So you will be able to examine the solving way of problems.
 * [New Year Chaos](https://github.com/lokman-hekim/HackerRank-Java/wiki/New-Year-Chaos)
 * [Minimum Swaps](https://github.com/lokman-hekim/HackerRank-Java/wiki/Minimum-Swaps)
 * [Array Manipulation](https://github.com/lokman-hekim/HackerRank-Java/wiki/Array-Manipulation)
+### Dictionaries and Hashmaps
+* [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-Java/wiki/Hash-Tables:Ransom-Note)
