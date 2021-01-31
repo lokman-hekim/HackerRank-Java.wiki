@@ -69,6 +69,7 @@ Print Yes if he can use the magazine to create an untraceable replica of his ran
 Harold's magazine is missing the word some.
 
 
-**My Solution**
+**My Solution**  
+
 [Java - Hash Tables: Ransom Note - on Github Repo](https://github.com/lokman-hekim/HackerRank-Java/tree/master/HashTablesRansomNote)  
 
