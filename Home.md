@@ -16,4 +16,5 @@ So you will be able to examine the solving way of problems.
 * [Minimum Swaps](https://github.com/lokman-hekim/HackerRank-Java/wiki/Minimum-Swaps)
 * [Array Manipulation](https://github.com/lokman-hekim/HackerRank-Java/wiki/Array-Manipulation)
 ### Dictionaries and Hashmaps
-* [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-Java/wiki/Hash-Tables:Ransom-Note)
+* [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-Java/wiki/Hash-Tables:Ransom-Note)  
+* [Two Strings](https://github.com/lokman-hekim/HackerRank-Java/wiki/Two-Strings)
