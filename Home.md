@@ -18,3 +18,5 @@ So you will be able to examine the solving way of problems.
 ### Dictionaries and Hashmaps
 * [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-Java/wiki/Hash-Tables:Ransom-Note)  
 * [Two Strings](https://github.com/lokman-hekim/HackerRank-Java/wiki/Two-Strings)
+### Strings
+* [Game Of Thrones 1](https://github.com/lokman-hekim/HackerRank-Java/wiki/Game-of-Thrones)
